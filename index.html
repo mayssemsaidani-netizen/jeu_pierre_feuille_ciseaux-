@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<head>
+    <title>Pierre - Feuille - Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>✊ Pierre - 📄 Feuille - ✂️ Ciseaux</h1>
+        <p>Bienvenue dans notre jeu !</p>
+    </header>
+
+    <main class="game-container">
+
+        <h2>Choisissez votre option</h2>
+        <p class="instruction">
+            Choisissez pierre, feuille ou ciseaux pour commencer.
+        </p>
+
+        <section class="choices">
+
+            <button class="choice" data-choice="pierre">
+                ✊
+                <span>Pierre</span>
+            </button>
+
+            <button class="choice" data-choice="feuille">
+                📄
+                <span>Feuille</span>
+            </button>
+
+            <button class="choice" data-choice="ciseaux">
+                ✂️
+                <span>Ciseaux</span>
+            </button>
+
+        </section>
+
+        <section class="result-section">
+
+            <div class="players">
+                <div class="player">
+                    <h3>Vous</h3>
+                    <p id="player-choice">❔</p>
+                </div>
+
+                <div class="player">
+                    <h3>Ordinateur</h3>
+                    <p id="computer-choice">❔</p>
+                </div>
+            </div>
+
+            <h2 id="result">À vous de jouer !</h2>
+
+        </section>
+
+        <section class="score-section">
+            <div>
+                <h3>Votre score</h3>
+                <p id="player-score">0</p>
+            </div>
+
+            <div>
+                <h3>Score ordinateur</h3>
+                <p id="computer-score">0</p>
+            </div>
+        </section>
+
+        <button id="reset-btn">Recommencer</button>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Pierre Feuille Ciseaux | Web Project</p>
+    </footer>
+
+</body>
+</html>

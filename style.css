@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17152f, #34265b);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #c8c3df;
+}
+
+.game-container {
+    background: #ffffff;
+    color: #28243f;
+    width: 90%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.game-container h2 {
+    margin-bottom: 15px;
+}
+
+.instruction {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.choice {
+    background: #f1effb;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    width: 125px;
+    height: 120px;
+    font-size: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice span {
+    display: block;
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #34265b;
+}
+
+.choice:hover {
+    background: #e2dcfa;
+    border-color: #7254c7;
+    transform: translateY(-5px);
+}
+
+.result-section {
+    background: #f8f7fc;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.players {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+}
+
+.player p {
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+#result {
+    color: #7254c7;
+    font-size: 23px;
+}
+
+.score-section {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.score-section h3 {
+    font-size: 16px;
+}
+
+.score-section p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #7254c7;
+    margin-top: 10px;
+}
+
+#reset-btn {
+    background: #7254c7;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reset-btn:hover {
+    background: #4e358f;
+    transform: scale(1.05);
+}
+
+footer {
+    padding: 25px;
+    color: #c8c3df;
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    .game-container {
+        padding: 25px 15px;
+    }
+
+    .choice {
+        width: 90px;
+        height: 100px;
+    }
+}
